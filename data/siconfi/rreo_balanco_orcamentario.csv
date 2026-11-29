@@ -21366,6 +21366,422 @@ exercicio,demonstrativo,periodo,periodicidade,instituicao,cod_ibge,uf,populacao,
 2026,RREO,4,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),OutrasDespesasCorrentesIntra,OUTRAS DESPESAS CORRENTES,1108500.0
 2026,RREO,4,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),OutrasDespesasCorrentesIntra,OUTRAS DESPESAS CORRENTES,1108500.0
 2026,RREO,4,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),OutrasDespesasCorrentesIntra,OUTRAS DESPESAS CORRENTES,1108500.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),2362127607.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),2321498903.6
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),402640424.53
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),17.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),2308189801.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),99.43
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),13309101.9
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasCorrentes,RECEITAS CORRENTES,2134948561.75
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasCorrentes,RECEITAS CORRENTES,2116227789.39
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasCorrentes,RECEITAS CORRENTES,397078836.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasCorrentes,RECEITAS CORRENTES,18.76
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasCorrentes,RECEITAS CORRENTES,2160610470.05
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasCorrentes,RECEITAS CORRENTES,102.1
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasCorrentes,RECEITAS CORRENTES,-44382680.66
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",821605746.88
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",704573877.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",155556599.53
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",22.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",810430455.83
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",115.02
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaTributaria,"IMPOSTOS, TAXAS E CONTRIBUIÇÕES DE MELHORIA",-105856577.85
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,Impostos,Impostos,719290511.95
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),Impostos,Impostos,609774982.66
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),Impostos,Impostos,142155719.13
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),Impostos,Impostos,23.31
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),Impostos,Impostos,699768697.46
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),Impostos,Impostos,114.76
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),Impostos,Impostos,-89993714.8
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,Taxas,Taxas,102315234.93
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),Taxas,Taxas,94798895.32
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),Taxas,Taxas,13400880.4
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),Taxas,Taxas,14.14
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),Taxas,Taxas,110661758.37
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),Taxas,Taxas,116.73
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),Taxas,Taxas,-15862863.05
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaDeContribuicoes,CONTRIBUIÇÕES,98606250.6
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaDeContribuicoes,CONTRIBUIÇÕES,122208270.23
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaDeContribuicoes,CONTRIBUIÇÕES,18397978.2
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaDeContribuicoes,CONTRIBUIÇÕES,15.05
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaDeContribuicoes,CONTRIBUIÇÕES,100804747.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaDeContribuicoes,CONTRIBUIÇÕES,82.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaDeContribuicoes,CONTRIBUIÇÕES,21403522.74
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ContribuicoesSociais,Contribuições Sociais,39850000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ContribuicoesSociais,Contribuições Sociais,73160556.07
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ContribuicoesSociais,Contribuições Sociais,7145085.11
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ContribuicoesSociais,Contribuições Sociais,9.77
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ContribuicoesSociais,Contribuições Sociais,39503319.65
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ContribuicoesSociais,Contribuições Sociais,54.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ContribuicoesSociais,Contribuições Sociais,33657236.42
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,58756250.6
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,49047714.16
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,11252893.09
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,22.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,61301427.84
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,124.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ContribuicaoDeIluminacaoPublica,Contribuição para o Custeio do Serviço de Iluminação Pública,-12253713.68
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaPatrimonial,RECEITA PATRIMONIAL,30083090.57
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaPatrimonial,RECEITA PATRIMONIAL,27269196.73
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaPatrimonial,RECEITA PATRIMONIAL,29988938.18
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaPatrimonial,RECEITA PATRIMONIAL,109.97
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaPatrimonial,RECEITA PATRIMONIAL,169834724.92
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaPatrimonial,RECEITA PATRIMONIAL,622.81
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaPatrimonial,RECEITA PATRIMONIAL,-142565528.19
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,2941728.74
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,3686734.44
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,526926.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,14.29
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,3158749.52
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,85.68
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasImobiliarias,Exploração do Patrimônio Imobiliário do Estado,527984.92
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasDeValoresMobiliarios,Valores Mobiliários,26678093.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasDeValoresMobiliarios,Valores Mobiliários,22733136.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasDeValoresMobiliarios,Valores Mobiliários,29412119.05
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasDeValoresMobiliarios,Valores Mobiliários,129.38
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasDeValoresMobiliarios,Valores Mobiliários,164178811.36
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasDeValoresMobiliarios,Valores Mobiliários,722.2
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasDeValoresMobiliarios,Valores Mobiliários,-141445674.66
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ExploracaoDeRecursosNaturais,Exploração de Recursos Naturais,463268.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ExploracaoDeRecursosNaturais,Exploração de Recursos Naturais,849325.59
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ExploracaoDeRecursosNaturais,Exploração de Recursos Naturais,49892.64
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ExploracaoDeRecursosNaturais,Exploração de Recursos Naturais,5.87
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ExploracaoDeRecursosNaturais,Exploração de Recursos Naturais,2497164.04
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ExploracaoDeRecursosNaturais,Exploração de Recursos Naturais,294.02
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ExploracaoDeRecursosNaturais,Exploração de Recursos Naturais,-1647838.45
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,1159414947.76
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,1230060354.63
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,185010068.58
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,15.04
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,1038750457.46
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,84.45
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentes,TRANSFERÊNCIAS CORRENTES,191309897.17
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,349225187.04
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,464252134.91
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,55727692.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,12.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,301373149.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,64.92
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,162878985.67
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,384283042.81
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,339901630.33
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,55982342.53
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,16.47
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,350828322.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,103.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,-10926691.75
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentesDosMunicipiosEDeSuasEntidades,Transferências dos Municípios e de suas Entidades,142736.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDosMunicipiosEDeSuasEntidades,Transferências dos Municípios e de suas Entidades,523218.67
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDosMunicipiosEDeSuasEntidades,Transferências dos Municípios e de suas Entidades,-523218.67
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDeInstituicoesPrivadas,Transferências de Instituições Privadas,549629.43
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDeInstituicoesPrivadas,Transferências de Instituições Privadas,-549629.43
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,425906717.91
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,425906589.39
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,73157297.07
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,17.18
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,385476138.04
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,90.51
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasCorrentesDeOutrasInstituicoesPublicas,Transferências de Outras Instituições Públicas,40430451.35
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,25238525.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,32116089.82
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,8125252.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,25.3
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,40790084.35
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,127.01
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),OutrasReceitasCorrentes,OUTRAS RECEITAS CORRENTES,-8673994.53
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,MultasEJurosDeMora,"Multas Administrativas, Contratuais e Judiciais",11061211.16
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),MultasEJurosDeMora,"Multas Administrativas, Contratuais e Judiciais",19877120.65
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),MultasEJurosDeMora,"Multas Administrativas, Contratuais e Judiciais",3330446.81
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),MultasEJurosDeMora,"Multas Administrativas, Contratuais e Judiciais",16.76
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),MultasEJurosDeMora,"Multas Administrativas, Contratuais e Judiciais",11711271.48
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),MultasEJurosDeMora,"Multas Administrativas, Contratuais e Judiciais",58.92
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),MultasEJurosDeMora,"Multas Administrativas, Contratuais e Judiciais",8165849.17
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",7021526.89
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",5874948.69
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",589057.33
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",10.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",1918351.05
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",32.65
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),IndenizacoesERestituicoes,"Indenizações, Restituições e Ressarcimentos",3956597.64
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasCorrentesDiversas,Demais Receitas Correntes,7155787.89
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasCorrentesDiversas,Demais Receitas Correntes,6364020.48
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasCorrentesDiversas,Demais Receitas Correntes,4205748.35
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasCorrentesDiversas,Demais Receitas Correntes,66.09
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasCorrentesDiversas,Demais Receitas Correntes,27160461.82
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasCorrentesDiversas,Demais Receitas Correntes,426.78
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasCorrentesDiversas,Demais Receitas Correntes,-20796441.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasDeCapital,RECEITAS DE CAPITAL,227179045.95
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasDeCapital,RECEITAS DE CAPITAL,205271114.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasDeCapital,RECEITAS DE CAPITAL,5561587.55
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasDeCapital,RECEITAS DE CAPITAL,2.71
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasDeCapital,RECEITAS DE CAPITAL,147579331.65
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasDeCapital,RECEITAS DE CAPITAL,71.89
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasDeCapital,RECEITAS DE CAPITAL,57691782.56
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,141907931.68
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,120000000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,475776.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,0.4
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,91147031.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,75.96
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasDeOperacoesDeCredito,OPERAÇÕES DE CRÉDITO,28852968.79
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,136440931.68
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,114533000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,80652755.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,70.42
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),OperacoesDeCreditoInternas,Operações de Crédito - Mercado Interno,33880244.79
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,OperacoesDeCreditoExternas,Operações de Crédito - Mercado Externo,5467000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),OperacoesDeCreditoExternas,Operações de Crédito - Mercado Externo,5467000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),OperacoesDeCreditoExternas,Operações de Crédito - Mercado Externo,475776.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),OperacoesDeCreditoExternas,Operações de Crédito - Mercado Externo,8.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),OperacoesDeCreditoExternas,Operações de Crédito - Mercado Externo,10494276.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),OperacoesDeCreditoExternas,Operações de Crédito - Mercado Externo,191.96
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),OperacoesDeCreditoExternas,Operações de Crédito - Mercado Externo,-5027276.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,AlienacaoDeBens,ALIENAÇÃO DE BENS,500000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),AlienacaoDeBens,ALIENAÇÃO DE BENS,500000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),AlienacaoDeBens,ALIENAÇÃO DE BENS,7547171.17
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),AlienacaoDeBens,ALIENAÇÃO DE BENS,1509.43
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),AlienacaoDeBens,ALIENAÇÃO DE BENS,-7047171.17
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,AlienacaoDeBensMoveis,Alienação de Bens Móveis,500000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),AlienacaoDeBensMoveis,Alienação de Bens Móveis,500000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),AlienacaoDeBensMoveis,Alienação de Bens Móveis,7547171.17
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),AlienacaoDeBensMoveis,Alienação de Bens Móveis,1509.43
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),AlienacaoDeBensMoveis,Alienação de Bens Móveis,-7047171.17
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,84771114.27
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,84771114.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,5085811.55
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,6.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,48885129.27
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,57.67
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasDeCapital,TRANSFERÊNCIAS DE CAPITAL,35885984.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,39979667.74
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,39979667.71
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,3299276.07
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,8.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,16670043.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,41.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasDeCapitalDaUniaoEDeSuasEntidades,Transferências da União e de suas Entidades,23309624.68
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,44791446.53
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,44791446.5
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,1786535.48
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,3.99
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,32215086.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,71.92
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TransferenciasDeCapitalDosEstadosEDoDistritoFederalEDeSuasEntidades,Transferências dos Estados e do Distrito Federal e de suas Entidades,12576360.26
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasIntraOrcamentariasTotal,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),71930000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasIntraOrcamentariasTotal,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),132056180.63
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasIntraOrcamentariasTotal,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),11212959.36
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasIntraOrcamentariasTotal,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),8.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasIntraOrcamentariasTotal,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),64887180.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasIntraOrcamentariasTotal,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),49.14
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasIntraOrcamentariasTotal,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),67169000.39
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),2434057607.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),2453555084.23
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),413853383.89
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),16.87
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),2373076981.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),96.72
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),SubtotalDasReceitas,SUBTOTAL DAS RECEITAS (III) = (I + II),80478102.29
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),2434057607.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),2453555084.23
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),413853383.89
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),16.87
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),2373076981.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),96.72
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),TotalReceitas,TOTAL DAS RECEITAS (V) = (III + IV),80478102.29
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),2434057607.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),2453555084.23
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),413853383.89
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),16.87
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),2373076981.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),TotalReceitasComDeficit,TOTAL COM DÉFICIT (VII) = (V + VI),96.72
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),SaldoDeExerciciosAnterioresUtilizadosParaCreditosAdicionais,SALDOS DE EXERCÍCIOS ANTERIORES,283418565.74
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),SaldoDeExerciciosAnterioresUtilizadosParaCreditosAdicionais,SALDOS DE EXERCÍCIOS ANTERIORES,283418565.74
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),SuperavitFinanceiro,Superávit Financeiro Utilizado para Créditos Adicionais,283418565.74
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),SuperavitFinanceiro,Superávit Financeiro Utilizado para Créditos Adicionais,283418565.74
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),2294387999.36
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),2694255684.52
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),338107774.86
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),2221126460.73
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),473129223.79
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),416547764.91
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),1935552149.29
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),758703535.23
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasExcetoIntraOrcamentarias,DESPESAS (EXCETO INTRA-ORÇAMENTÁRIAS) (VIII),1909529896.43
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasCorrentes,DESPESAS CORRENTES,1883875500.15
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasCorrentes,DESPESAS CORRENTES,2194256239.15
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasCorrentes,DESPESAS CORRENTES,303482235.73
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasCorrentes,DESPESAS CORRENTES,1877244300.83
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasCorrentes,DESPESAS CORRENTES,317011938.32
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasCorrentes,DESPESAS CORRENTES,356074063.15
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasCorrentes,DESPESAS CORRENTES,1712947804.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasCorrentes,DESPESAS CORRENTES,481308435.07
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasCorrentes,DESPESAS CORRENTES,1689523540.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,1002131477.51
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,1025666428.99
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,158957956.19
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,809209598.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,216456830.01
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,159933867.6
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,806829009.85
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,218837419.14
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),PessoalEEncargosSociais,PESSOAL E ENCARGOS SOCIAIS,798964951.48
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,31758198.41
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,38337805.5
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,1496686.67
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,38114492.17
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,223313.33
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,10215339.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,34775087.65
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,3562717.85
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),JurosEEncargosDaDivida,JUROS E ENCARGOS DA DÍVIDA,32596411.15
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,849985824.23
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,1130252004.66
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,143027592.87
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,1029920209.68
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,100331794.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,185924856.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,871343706.58
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,258908298.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),OutrasDespesasCorrentes,OUTRAS DESPESAS CORRENTES,857962177.61
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasDeCapital,DESPESAS DE CAPITAL,408512499.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasDeCapital,DESPESAS DE CAPITAL,497999445.37
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasDeCapital,DESPESAS DE CAPITAL,34625539.13
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasDeCapital,DESPESAS DE CAPITAL,343882159.9
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasDeCapital,DESPESAS DE CAPITAL,154117285.47
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasDeCapital,DESPESAS DE CAPITAL,60473701.76
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasDeCapital,DESPESAS DE CAPITAL,222604345.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasDeCapital,DESPESAS DE CAPITAL,275395100.16
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasDeCapital,DESPESAS DE CAPITAL,220006356.19
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),Investimentos,INVESTIMENTOS,360843499.21
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),Investimentos,INVESTIMENTOS,448337885.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,Investimentos,INVESTIMENTOS,34625539.78
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),Investimentos,INVESTIMENTOS,294282160.55
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),Investimentos,INVESTIMENTOS,154055724.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,Investimentos,INVESTIMENTOS,47108293.53
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),Investimentos,INVESTIMENTOS,176264173.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),Investimentos,INVESTIMENTOS,272073712.46
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),Investimentos,INVESTIMENTOS,175205121.62
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),InversoesFinanceiras,INVERSÕES FINANCEIRAS,4669000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),InversoesFinanceiras,INVERSÕES FINANCEIRAS,4661559.88
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),InversoesFinanceiras,INVERSÕES FINANCEIRAS,4600000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),InversoesFinanceiras,INVERSÕES FINANCEIRAS,61559.88
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),InversoesFinanceiras,INVERSÕES FINANCEIRAS,4600000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),InversoesFinanceiras,INVERSÕES FINANCEIRAS,61559.88
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),InversoesFinanceiras,INVERSÕES FINANCEIRAS,4600000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,43000000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,45000000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,-0.65
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,44999999.35
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,0.65
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,13365408.23
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,41740172.18
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,3259827.82
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),AmortizacaoDaDivida,AMORTIZAÇÃO DA DÍVIDA,40201234.57
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,2000000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,2000000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,2000000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),ReservaDeContingencia,RESERVA DE CONTINGÊNCIA,2000000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),78369608.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),77570624.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),18473064.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),18473064.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasIntraOrcamentariasTotal,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),53579795.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),2372757607.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),2771826309.01
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),349250065.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),2280224020.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),491602288.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),427690055.99
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),1994649709.54
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),777176599.47
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),SubtotalDasDespesas,SUBTOTAL DAS DESPESAS (X) = (VIII + IX),1963109691.46
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),2372757607.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),2771826309.01
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),349250065.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),2280224020.98
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),491602288.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),427690055.99
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),1994649709.54
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),777176599.47
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),TotalDespesas,TOTAL DAS DESPESAS (XII) = (X + XI),1963109691.46
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),Superavit,SUPERÁVIT (XIII),92852960.96
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),Superavit,SUPERÁVIT (XIII),378427272.4
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),Superavit,SUPERÁVIT (XIII),409967290.48
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),2372757607.7
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),2771826309.01
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),349250065.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),2373076981.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),427690055.99
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),2373076981.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),TotalDespesasComSuperavit,TOTAL COM SUPERÁVIT (XIV) = (XII + XIII),2373076981.94
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),ReservaDoRPPS,RESERVA DO RPPS,61300000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),ReservaDoRPPS,RESERVA DO RPPS,61300000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),ReservaDoRPPS,RESERVA DO RPPS,61300000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),ReservaDoRPPS,RESERVA DO RPPS,61300000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasIntraOrcamentarias,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),71930000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasIntraOrcamentarias,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),132056180.63
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasIntraOrcamentarias,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),11212959.36
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasIntraOrcamentarias,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),8.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasIntraOrcamentarias,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),64887180.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasIntraOrcamentarias,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),49.14
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasIntraOrcamentarias,RECEITAS (INTRA-ORÇAMENTÁRIAS) (II),67169000.39
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasCorrentesIntra,RECEITAS CORRENTES,71930000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasCorrentesIntra,RECEITAS CORRENTES,132056180.63
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasCorrentesIntra,RECEITAS CORRENTES,11212959.36
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitasCorrentesIntra,RECEITAS CORRENTES,8.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitasCorrentesIntra,RECEITAS CORRENTES,64887180.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitasCorrentesIntra,RECEITAS CORRENTES,49.14
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitasCorrentesIntra,RECEITAS CORRENTES,67169000.39
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitaDeContribuicoesIntra,CONTRIBUIÇÕES,71930000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitaDeContribuicoesIntra,CONTRIBUIÇÕES,132056180.63
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitaDeContribuicoesIntra,CONTRIBUIÇÕES,11212959.36
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ReceitaDeContribuicoesIntra,CONTRIBUIÇÕES,8.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ReceitaDeContribuicoesIntra,CONTRIBUIÇÕES,64887180.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ReceitaDeContribuicoesIntra,CONTRIBUIÇÕES,49.14
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ReceitaDeContribuicoesIntra,CONTRIBUIÇÕES,67169000.39
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ContribuicoesSociaisIntra,Contribuições Sociais,71930000.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ContribuicoesSociaisIntra,Contribuições Sociais,132056180.63
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,No Bimestre (b),ContribuicoesSociaisIntra,Contribuições Sociais,11212959.36
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (b/a),ContribuicoesSociaisIntra,Contribuições Sociais,8.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,Até o Bimestre (c),ContribuicoesSociaisIntra,Contribuições Sociais,64887180.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,% (c/a),ContribuicoesSociaisIntra,Contribuições Sociais,49.14
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (a-c),ContribuicoesSociaisIntra,Contribuições Sociais,67169000.39
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),78369608.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),77570624.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),18473064.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),18473064.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasIntraOrcamentarias,DESPESAS (INTRA-ORÇAMENTÁRIAS) (IX),53579795.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),DespesasCorrentesIntra,DESPESAS CORRENTES,78369608.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),DespesasCorrentesIntra,DESPESAS CORRENTES,77570624.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,DespesasCorrentesIntra,DESPESAS CORRENTES,11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),DespesasCorrentesIntra,DESPESAS CORRENTES,59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),DespesasCorrentesIntra,DESPESAS CORRENTES,18473064.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,DespesasCorrentesIntra,DESPESAS CORRENTES,11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),DespesasCorrentesIntra,DESPESAS CORRENTES,59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),DespesasCorrentesIntra,DESPESAS CORRENTES,18473064.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),DespesasCorrentesIntra,DESPESAS CORRENTES,53579795.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,77161108.34
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,77512124.49
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS NO BIMESTRE,PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS EMPENHADAS ATÉ O BIMESTRE (f),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,18414564.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS NO BIMESTRE,PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,11142291.08
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,59097560.25
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,18414564.24
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DESPESAS PAGAS ATÉ O BIMESTRE (j),PessoalEEncargosSociaisIntra,PESSOAL E ENCARGOS SOCIAIS,53579795.03
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO INICIAL (d),OutrasDespesasCorrentesIntra,OUTRAS DESPESAS CORRENTES,1208500.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,DOTAÇÃO ATUALIZADA (e),OutrasDespesasCorrentesIntra,OUTRAS DESPESAS CORRENTES,58500.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (g) = (e-f),OutrasDespesasCorrentesIntra,OUTRAS DESPESAS CORRENTES,58500.0
+2026,RREO,5,B,Prefeitura Municipal de Vila Velha - ES,3205200,ES,506779,RREO-Anexo 01,M,Padrão,SALDO (i) = (e-h),OutrasDespesasCorrentesIntra,OUTRAS DESPESAS CORRENTES,58500.0
 2025,RREO,1,B,Prefeitura Municipal de Vitória - ES,3205309,ES,331785,RREO-Anexo 01,M,Padrão,PREVISÃO INICIAL,ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),3334793864.0
 2025,RREO,1,B,Prefeitura Municipal de Vitória - ES,3205309,ES,331785,RREO-Anexo 01,M,Padrão,PREVISÃO ATUALIZADA (a),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),3334793864.0
 2025,RREO,1,B,Prefeitura Municipal de Vitória - ES,3205309,ES,331785,RREO-Anexo 01,M,Padrão,No Bimestre (b),ReceitasExcetoIntraOrcamentarias,RECEITAS (EXCETO INTRA-ORÇAMENTÁRIAS) (I),515427611.1
