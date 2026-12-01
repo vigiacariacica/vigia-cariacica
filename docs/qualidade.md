@@ -1,13 +1,13 @@
 # Qualidade dos dados
 
-_Última execução: 2026-11-30T11:53:57Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
+_Última execução: 2026-12-01T13:12:43Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
 
 **Status:** ❌ há problemas (ver abaixo)
 
-- Checagens feitas: 869 · falharam: 12 (bloqueantes: 0)
+- Checagens feitas: 1013 · falharam: 14 (bloqueantes: 0)
 - Fontes que não responderam: transparencia
 - Fora do ar há pouco tempo (bloqueio ou queda da fonte, sem alarme): tesouro, externos (histórico em `data/qualidade/fontes_fora.csv`)
-- Arquivos crus baixados hoje: 99 (hash SHA-256 em `data/qualidade/manifesto.csv`)
+- Arquivos crus baixados hoje: 157 (hash SHA-256 em `data/qualidade/manifesto.csv`)
 
 Quando uma checagem bloqueante falha, o arquivo novo **não** é gravado: fica a versão anterior.
 
@@ -22,6 +22,8 @@ Quando uma checagem bloqueante falha, o arquivo novo **não** é gravado: fica a
 | emendas_2031.csv | ano_no_futuro | não | a prefeitura lista emendas no exercício 2031 (provavelmente data de validade digitada como ano) |
 | obras_2026.csv | sem_dados | não | a prefeitura respondeu 'sem dados' para as obras de 2026; nada gravado |
 | diarias | pseudonimo_sem_segredo | não | segredo VIGIA_SAL_PSEUDONIMO ausente: a coluna IdBeneficiario fica vazia (nome e CPF nunca são gravados) |
+| licitacoes_2021.csv | ano_fechado_inalterado | não | linhas 2365→2366, total R$ 1.918.526.164,24→1.923.839.760,04 |
+| licitacoes_2024.csv | ano_fechado_inalterado | não | linhas 2556→2657, total R$ 862.649.226,78→862.767.097,50 |
 | vinculos.csv | folha_nominal_adiada | não | 2026/8: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
 | vinculos.csv | folha_nominal_adiada | não | 2026/7: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
 | vinculos.csv | folha_nominal_adiada | não | 2026/4: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
@@ -51,3 +53,5 @@ Anos já encerrados são baixados de novo uma vez por mês. A coluna Origem comp
 | Detectado em | Arquivo | Linhas | Total (R$) | Origem |
 |---|---|---|---|---|
 | 2026-11-07 | pagamentos_2023.csv | 24625→24623 | 1.336.095.503,11→1.336.095.503,11 | nosso leitor (correção de 07/11/2026: 2 registros vazios removidos; total igual) |
+| 2026-12-01 | licitacoes_2021.csv | 2365→2366 | 1.918.526.164,24→1.923.839.760,04 | prefeitura (arquivo publicado mudou) |
+| 2026-12-01 | licitacoes_2024.csv | 2556→2657 | 862.649.226,78→862.767.097,50 | prefeitura (arquivo publicado mudou) |
