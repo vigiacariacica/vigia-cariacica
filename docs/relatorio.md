@@ -1,6 +1,6 @@
 # Vigia Cariacica: relatório automático
 
-_Gerado em 01/12/2026 13:12 (UTC). Dados públicos oficiais; como cada dado é obtido em [METODOLOGIA.md](METODOLOGIA.md)._
+_Gerado em 02/12/2026 12:45 (UTC). Dados públicos oficiais; como cada dado é obtido em [METODOLOGIA.md](METODOLOGIA.md)._
 
 ## Placar de resultados
 
@@ -35,15 +35,15 @@ Fonte: Portal da Transparência de Cariacica, campo "fonte de recursos" e "natur
 
 | Origem | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | % em 2026 |
 |---|---|---|---|---|---|---|---|
-| Impostos e transferências livres (IPTU, ISS, ICMS, FPM…) | 467,6 | 610,0 | 666,9 | 772,7 | 902,7 | 926,2 | 52,4% |
-| FUNDEB (educação básica) | 250,7 | 312,2 | 354,3 | 432,5 | 445,6 | 483,5 | 27,4% |
-| Saúde: SUS (fundo a fundo) e convênios | 55,3 | 54,0 | 57,6 | 84,6 | 93,0 | 72,3 | 4,1% |
-| Convênios e outras transferências da União e do Estado | 10,4 | 28,1 | 30,1 | 32,9 | 54,4 | 68,1 | 3,9% |
+| Impostos e transferências livres (IPTU, ISS, ICMS, FPM…) | 467,6 | 610,0 | 666,9 | 772,7 | 902,7 | 930,7 | 52,5% |
+| FUNDEB (educação básica) | 250,7 | 312,2 | 354,3 | 432,5 | 445,6 | 483,5 | 27,3% |
+| Saúde: SUS (fundo a fundo) e convênios | 55,3 | 54,0 | 57,6 | 84,6 | 93,0 | 73,1 | 4,1% |
+| Convênios e outras transferências da União e do Estado | 10,4 | 28,1 | 30,1 | 32,9 | 54,4 | 68,3 | 3,9% |
 | Operações de crédito (empréstimos) | 4,6 | 45,3 | 62,4 | 64,9 | 14,7 | 49,2 | 2,8% |
-| COSIP (contribuição de iluminação pública) | 41,6 | 31,2 | 41,2 | 38,3 | 37,9 | 41,0 | 2,3% |
-| Educação: salário-educação, FNDE (merenda, transporte) e convênios | 24,4 | 38,3 | 31,6 | 52,8 | 53,4 | 39,0 | 2,2% |
+| COSIP (contribuição de iluminação pública) | 41,6 | 31,2 | 41,2 | 38,3 | 37,9 | 41,7 | 2,4% |
+| Educação: salário-educação, FNDE (merenda, transporte) e convênios | 24,4 | 38,3 | 31,6 | 52,8 | 53,4 | 39,1 | 2,2% |
 | Royalties e compensações financeiras (petróleo, minerais) | 13,4 | 17,8 | 21,3 | 21,5 | 22,3 | 24,4 | 1,4% |
-| Previdência dos servidores (RPPS) | 12,0 | 13,0 | 32,7 | 22,0 | 25,0 | 21,8 | 1,2% |
+| Previdência dos servidores (RPPS) | 12,0 | 13,0 | 32,7 | 22,0 | 25,0 | 22,0 | 1,2% |
 | Assistência social: FNAS e convênios | 10,8 | 11,2 | 12,6 | 18,1 | 20,7 | 19,5 | 1,1% |
 | Fundos e outros recursos vinculados | 2,5 | 8,6 | 28,0 | 74,0 | 24,5 | 17,0 | 1,0% |
 | Emendas Pix (transferências especiais da União) | 0,8 | 1,9 | 0,5 | 18,2 | 9,3 | 3,2 | 0,2% |
@@ -54,25 +54,25 @@ Fonte: Portal da Transparência de Cariacica, campo "fonte de recursos" e "natur
 
 | Tipo de gasto | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | % em 2026 |
 |---|---|---|---|---|---|---|---|
-| Custeio (serviços, materiais, contratos) | 385,7 | 485,6 | 525,8 | 682,1 | 703,7 | 723,4 | 40,9% |
-| Pessoal e encargos | 381,3 | 461,3 | 523,5 | 605,7 | 677,7 | 673,3 | 38,1% |
-| Investimentos (obras e equipamentos) | 96,8 | 184,9 | 234,9 | 285,9 | 252,1 | 305,2 | 17,3% |
+| Custeio (serviços, materiais, contratos) | 385,7 | 485,6 | 525,8 | 682,1 | 703,7 | 728,6 | 41,1% |
+| Pessoal e encargos | 381,3 | 461,3 | 523,5 | 605,7 | 677,7 | 674,0 | 38,0% |
+| Investimentos (obras e equipamentos) | 96,8 | 184,9 | 234,9 | 285,9 | 252,1 | 305,5 | 17,2% |
 | Amortização da dívida | 20,7 | 19,3 | 28,7 | 34,3 | 40,4 | 36,4 | 2,1% |
-| Juros da dívida | 9,8 | 21,5 | 28,5 | 27,1 | 31,7 | 28,8 | 1,6% |
+| Juros da dívida | 9,8 | 21,5 | 28,5 | 27,1 | 31,7 | 29,4 | 1,7% |
 | Inversões financeiras | 0,0 | 0,0 | 0,0 | 1,1 | 0,0 | 0,0 | 0,0% |
 
 ### Quem recebe
 
 | Quem recebeu | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | % em 2026 |
 |---|---|---|---|---|---|---|---|
-| Empresa | 348,3 | 471,8 | 567,8 | 742,0 | 699,5 | 782,1 | 44,3% |
-| Servidores ativos e aposentados (folha, encargos, previdência) | 381,3 | 461,3 | 525,8 | 616,1 | 684,3 | 680,8 | 38,5% |
-| Órgão público, consórcio público ou previdência | 57,4 | 76,8 | 53,5 | 49,1 | 107,0 | 113,9 | 6,4% |
-| Entidade sem fins lucrativos | 52,6 | 63,5 | 64,3 | 80,8 | 84,8 | 82,5 | 4,7% |
-| Dívida (bancos e credores) | 30,5 | 40,8 | 57,2 | 61,4 | 72,2 | 65,2 | 3,7% |
+| Empresa | 348,3 | 471,8 | 567,8 | 742,0 | 699,5 | 783,8 | 44,2% |
+| Servidores ativos e aposentados (folha, encargos, previdência) | 381,3 | 461,3 | 525,8 | 616,1 | 684,3 | 681,4 | 38,4% |
+| Órgão público, consórcio público ou previdência | 57,4 | 76,8 | 53,5 | 49,1 | 107,0 | 115,9 | 6,5% |
+| Entidade sem fins lucrativos | 52,6 | 63,5 | 64,3 | 80,8 | 84,8 | 82,8 | 4,7% |
+| Dívida (bancos e credores) | 30,5 | 40,8 | 57,2 | 61,4 | 72,2 | 65,8 | 3,7% |
 | Consórcio de empresas | 0,0 | 30,2 | 52,4 | 63,7 | 33,3 | 22,4 | 1,3% |
-| Concessionária (energia, água, telefonia, correios) | 19,2 | 19,4 | 13,9 | 16,9 | 19,2 | 16,1 | 0,9% |
-| Pessoa física | 5,0 | 8,8 | 6,6 | 6,2 | 5,4 | 4,3 | 0,2% |
+| Concessionária (energia, água, telefonia, correios) | 19,2 | 19,4 | 13,9 | 16,9 | 19,2 | 17,5 | 1,0% |
+| Pessoa física | 5,0 | 8,8 | 6,6 | 6,2 | 5,4 | 4,4 | 0,2% |
 
 ### Gasto por morador
 
@@ -85,7 +85,7 @@ População: a declarada ao Tesouro em cada ano (IBGE). Preços de 2025 pelo IPC
 | 2023 | 1.341,4 | 386.495 | 3.471 | 3.804 |
 | 2024 | 1.636,1 | 375.500 | 4.357 | 4.576 |
 | 2025 | 1.705,7 | 375.500 | 4.542 | 4.542 |
-| 2026 | 1.767,2 | 376.200 | 4.698 | 4.511 |
+| 2026 | 1.773,9 | 376.200 | 4.715 | 4.528 |
 
 ## Arrecadação de 2026 x previsão do orçamento (R$ milhões)
 
@@ -164,7 +164,7 @@ Fontes: SADIPEM (Tesouro Nacional, pedidos de empréstimo), RGF Anexo 2 (Siconfi
 | 2023 | 28,5 | 28,7 | 57,2 |
 | 2024 | 27,1 | 34,3 | 61,4 |
 | 2025 | 31,7 | 40,4 | 72,2 |
-| 2026 | 28,8 | 36,4 | 65,2 |
+| 2026 | 29,4 | 36,4 | 65,8 |
 
 ### Dívida no fim de cada ano (RGF, 3º quadrimestre)
 
@@ -225,19 +225,19 @@ Fonte: Ministério da Previdência, Indicador de Situação Previdenciária (A �
 | Vila Velha | B | A | A | B |
 | Vitória | B | A | B | A |
 
-## Pendências no CAUC (2026-11-19)
+## Pendências no CAUC (2026-12-02)
 
 Fonte: Tesouro Nacional, CAUC (situação para receber transferências voluntárias da União). "!" no relatório do Tesouro = sem comprovação válida naquele dia; o nome de cada código está nos metadados do Tesouro.
 
 | Cidade | Exigências sem comprovação válida |
 |---|---|
 | Cariacica | nenhuma |
-| Fundão | nenhuma |
-| Guarapari | nenhuma |
-| Serra | nenhuma |
-| Viana | nenhuma |
+| Fundão | 3.2.3 |
+| Guarapari | 3.2.3 |
+| Serra | 3.2.3 |
+| Viana | 3.2.3 |
 | Vila Velha | nenhuma |
-| Vitória | nenhuma |
+| Vitória | 3.2.3 |
 
 ## O que o Estado repassa a Cariacica
 
@@ -303,7 +303,7 @@ _Qualidade do dado oficial: em 2026-10, a coluna "Idade do paciente" bate com a 
 
 ## Quem mais recebe dinheiro da prefeitura (R$ milhões pagos, 2021–2026)
 
-Fonte: Portal da Transparência de Cariacica (pagamentos por empenho). Exclui folha de pagamento, previdência, tributos e outros órgãos públicos. Total pago a empresas e pessoas no período: R$ 4.418,2 mi; os 25 abaixo somam 55%.
+Fonte: Portal da Transparência de Cariacica (pagamentos por empenho). Exclui folha de pagamento, previdência, tributos e outros órgãos públicos. Total pago a empresas e pessoas no período: R$ 4.421,7 mi; os 25 abaixo somam 55%.
 
 | Fornecedor | CNPJ/CPF | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | Total |
 |---|---|---|---|---|---|---|---|---|
@@ -313,15 +313,15 @@ Fonte: Portal da Transparência de Cariacica (pagamentos por empenho). Exclui fo
 | IDEAL ENGENHARIA LTDA | 06.021.395/0001-95 | 0,0 | 1,9 | 1,2 | 28,4 | 40,4 | 67,1 | 139,0 |
 | INSTITUTO ESPERANCA | 10.779.749/0001-32 | 0,0 | 21,6 | 33,3 | 45,2 | 37,9 | 0,0 | 138,0 |
 | LIMPSERVICE SERVIÇOS LTDA - EPP | 05.361.150/0001-44 | 18,3 | 18,6 | 22,1 | 20,3 | 28,2 | 25,0 | 132,4 |
-| EDP ESPIRITO SANTO DISTRIBUICAO DE ENERGIA S.A. | 28.152.650/0001-71 | 18,8 | 18,3 | 12,5 | 16,4 | 18,8 | 15,9 | 100,6 |
+| EDP ESPIRITO SANTO DISTRIBUICAO DE ENERGIA S.A. | 28.152.650/0001-71 | 18,8 | 18,3 | 12,5 | 16,4 | 18,8 | 17,3 | 102,1 |
 | CONSORCIO S3 ILUMINACAO | 43.663.727/0001-61 | 0,0 | 16,9 | 18,2 | 19,0 | 20,8 | 19,4 | 94,2 |
 | MAPA CONSTRUTORA E SERVICOS EIRELI | 08.362.784/0001-00 | 13,2 | 17,7 | 13,8 | 19,7 | 14,0 | 13,6 | 92,0 |
 | COMPROCARD LTDA | 06.175.892/0001-48 | 0,0 | 0,0 | 17,3 | 24,7 | 23,3 | 23,7 | 89,0 |
 | URGON CONSTRUTORA LTDA EPP | 14.292.067/0001-51 | 9,9 | 34,0 | 24,5 | 6,3 | 0,0 | 0,0 | 74,8 |
-| C. S. COSTA COMERCIO E SERVICOS AMBIENTAIS LTDA | 06.178.268/0001-02 | 9,5 | 13,0 | 14,0 | 16,1 | 13,1 | 8,1 | 73,7 |
+| C. S. COSTA COMERCIO E SERVICOS AMBIENTAIS LTDA | 06.178.268/0001-02 | 9,5 | 13,0 | 14,0 | 16,1 | 13,1 | 8,2 | 73,8 |
 | AGENCIA ADVENTISTA DE DESENVOLVIMENTO E RECURSOS ASSISTENCIAIS SUDESTE BRASILEIRA | 16.524.054/0007-81 | 8,3 | 8,8 | 9,3 | 10,9 | 14,1 | 16,8 | 68,1 |
 | ENGEVIL ENGENHARIA LTDA | 05.764.427/0001-80 | 0,3 | 3,2 | 14,0 | 19,9 | 15,3 | 9,6 | 62,4 |
-| MARCA CONSTRUTORA E SERVICOS LTDA | 35.971.738/0001-80 | 9,4 | 8,6 | 8,1 | 11,3 | 12,6 | 11,5 | 61,5 |
+| MARCA CONSTRUTORA E SERVICOS LTDA | 35.971.738/0001-80 | 9,4 | 8,6 | 8,1 | 11,3 | 12,6 | 11,6 | 61,6 |
 | CINCO ESTRELAS CONSTRUTORA E INCORPORADORA EIRELI | 30.686.869/0001-00 | 3,8 | 3,3 | 0,1 | 0,0 | 3,0 | 51,1 | 61,3 |
 | ANDARES CONSTRUCAO CIVIL EIRELI EPP | 31.500.069/0001-08 | 0,0 | 9,6 | 16,2 | 17,6 | 12,1 | 5,6 | 61,2 |
 | PLUXEE BENEFICIOS BRASIL S.A. | 69.034.668/0001-56 | 0,0 | 0,0 | 11,6 | 16,4 | 15,6 | 15,5 | 59,1 |
@@ -398,44 +398,44 @@ Cada pedido protocolado pelo Vigia e o prazo da resposta: 20 dias na Lei de Aces
 
 | Prazo | Pedido | Protocolo | Assunto | Dias de atraso |
 |---|---|---|---|---|
-| 27/11/2026 | Pedido 1 | 008832.2026-93 | Servidores, para cruzar com sócios de fornecedores | 4 |
-| 27/11/2026 | Pedido 3 | 008835.2026-12 | Caronas em atas de consórcios (R$ 167 mi) | 4 |
-| 27/11/2026 | Pedido 6-B | 008836.2026-82 | PA do Trevo: contratos, metas e indicadores | 4 |
-| 27/11/2026 | Pedido 7 | 008833.2026-66 | Emergências prorrogadas, Serdel e limpeza | 4 |
-| 27/11/2026 | Pedido 7-B | 008837.2026-55 | Limpeza das escolas (Lumen) e licitações regulares | 4 |
-| 27/11/2026 | Pedido 8 | 008839.2026-98 | Indicações dos vereadores e o que foi feito | 4 |
-| 27/11/2026 | Pedido 9 | 008830.2026-50 | Tapa-buraco: onde foram os R$ 28,6 mi pagos em 2026 | 4 |
-| 27/11/2026 | Pedido 10 | 008834.2026-39 | Obras marcadas como paradas | 4 |
-| 27/11/2026 | Pedido 11 | 008838.2026-28 | Mapa do asfalto | 4 |
-| 27/11/2026 | Pedido 12 | 008831.2026-23 | Merenda comprada pelo CIM Polinorte | 4 |
-| 27/11/2026 | Pedido 13 | 008840.2026-71 | Himalaia: contratos, medições e preços | 4 |
-| 27/11/2026 | C1 | 008842.2026-17 | Dívida ativa: o que foi cobrado e o que foi perdoado | 4 |
-| 27/11/2026 | C2 | 008843.2026-87 | Cadastro de imóveis e IPTU | 4 |
-| 27/11/2026 | C4 | 008841.2026-44 | Convênios parados no caixa | 4 |
-| 30/11/2026 | Pedido 30 | 008907.2026-08 | Gasto com saúde por morador e espera no PA do Trevo | 1 |
-| 30/11/2026 | Pedido 14 | 008919.2026-72 | Créditos extras e excesso de arrecadação (PLE 56 e 57) | 1 |
-| 30/11/2026 | Pedido 15 | 008930.2026-66 | Tapa-buraco: medições com endereço e o 4º aditivo | 1 |
-| 30/11/2026 | Pedido 16 | 008920.2026-45 | Eventos da Mais Estrutura | 1 |
-| 30/11/2026 | Pedido 17 | 008921.2026-18 | Publicidade da Artcom | 1 |
-| 30/11/2026 | Pedido 18 | 008923.2026-61 | Encostas e chuva: plano de redução de risco e alerta por SMS | 1 |
-| 30/11/2026 | Pedido 19 | 008924.2026-34 | VAAR do Fundeb: condições, habilitação e plano para 2027 | 1 |
-| 30/11/2026 | Pedido 20 | 008925.2026-07 | Mortalidade infantil e pré-natal por UBS | 1 |
-| 30/11/2026 | Pedido 21 | 008926.2026-77 | Sífilis em gestantes e bebês | 1 |
-| 30/11/2026 | Pedido 22 | 008929.2026-93 | Esgoto: cumprimento da sentença federal de 2021 | 1 |
-| 30/11/2026 | Pedido 23 | 008932.2026-12 | Plano Municipal de Segurança e atas do Conselho | 1 |
-| 30/11/2026 | Pedido 24 | 008933.2026-82 | Aterro sanitário: contrato que vence em 10/12, substituto e pesagens | 1 |
-| 30/11/2026 | Pedido 25 | 008934.2026-55 | Material impresso da Educação (Conectar) | 1 |
-| 30/11/2026 | Pedido 26 | 008935.2026-28 | Fila da creche e da pré-escola por CMEI | 1 |
-| 30/11/2026 | Pedido 27 | 008936.2026-98 | Saúde da Família: equipes, cobertura e expansão | 1 |
-| 30/11/2026 | Pedido 28 | 008937.2026-71 | Receita de impostos de 2026: previsão de R$ 348 mi para R$ 599 mi | 1 |
-| 30/11/2026 | C3 | 2026111046 | PPP do esgoto: cobertura, obras e imóveis sem ligação por bairro | 1 |
-| 30/11/2026 | Pedido 29 | 2026111048 | Homicídios de 2019 a 2025 por bairro, dia e horário, sem nenhum nome | 1 |
-| 30/11/2026 | Pedido 31 | 008943.2026-06 | Limpeza das ruas: contrato da Forte Ambiental acaba em 02/12 sem licitação nova | 1 |
-| 30/11/2026 | Pedido 32 | 008944.2026-76 | Emergências que o Plano de Contratações 2026 previa licitar | 1 |
-| 30/11/2026 | Pedido 33 | 008945.2026-49 | Material da Moderna em 2024: R$ 38,5 mi pagos, contrato publicado de R$ 16,0 mi | 1 |
-| 30/11/2026 | Pedido 35 | 008947.2026-92 | Iluminação LED: contrato de R$ 107 mi que vence em 21/03/2027 | 1 |
-| 30/11/2026 | Pedido 37 | 008949.2026-38 | Fila de consultas especializadas e exames, por posto | 1 |
-| 30/11/2026 | Pedido 38 | 008950.2026-11 | Alfabetização por escola, 2023 a 2025, e metas | 1 |
+| 27/11/2026 | Pedido 1 | 008832.2026-93 | Servidores, para cruzar com sócios de fornecedores | 5 |
+| 27/11/2026 | Pedido 3 | 008835.2026-12 | Caronas em atas de consórcios (R$ 167 mi) | 5 |
+| 27/11/2026 | Pedido 6-B | 008836.2026-82 | PA do Trevo: contratos, metas e indicadores | 5 |
+| 27/11/2026 | Pedido 7 | 008833.2026-66 | Emergências prorrogadas, Serdel e limpeza | 5 |
+| 27/11/2026 | Pedido 7-B | 008837.2026-55 | Limpeza das escolas (Lumen) e licitações regulares | 5 |
+| 27/11/2026 | Pedido 8 | 008839.2026-98 | Indicações dos vereadores e o que foi feito | 5 |
+| 27/11/2026 | Pedido 9 | 008830.2026-50 | Tapa-buraco: onde foram os R$ 28,6 mi pagos em 2026 | 5 |
+| 27/11/2026 | Pedido 10 | 008834.2026-39 | Obras marcadas como paradas | 5 |
+| 27/11/2026 | Pedido 11 | 008838.2026-28 | Mapa do asfalto | 5 |
+| 27/11/2026 | Pedido 12 | 008831.2026-23 | Merenda comprada pelo CIM Polinorte | 5 |
+| 27/11/2026 | Pedido 13 | 008840.2026-71 | Himalaia: contratos, medições e preços | 5 |
+| 27/11/2026 | C1 | 008842.2026-17 | Dívida ativa: o que foi cobrado e o que foi perdoado | 5 |
+| 27/11/2026 | C2 | 008843.2026-87 | Cadastro de imóveis e IPTU | 5 |
+| 27/11/2026 | C4 | 008841.2026-44 | Convênios parados no caixa | 5 |
+| 30/11/2026 | Pedido 30 | 008907.2026-08 | Gasto com saúde por morador e espera no PA do Trevo | 2 |
+| 30/11/2026 | Pedido 14 | 008919.2026-72 | Créditos extras e excesso de arrecadação (PLE 56 e 57) | 2 |
+| 30/11/2026 | Pedido 15 | 008930.2026-66 | Tapa-buraco: medições com endereço e o 4º aditivo | 2 |
+| 30/11/2026 | Pedido 16 | 008920.2026-45 | Eventos da Mais Estrutura | 2 |
+| 30/11/2026 | Pedido 17 | 008921.2026-18 | Publicidade da Artcom | 2 |
+| 30/11/2026 | Pedido 18 | 008923.2026-61 | Encostas e chuva: plano de redução de risco e alerta por SMS | 2 |
+| 30/11/2026 | Pedido 19 | 008924.2026-34 | VAAR do Fundeb: condições, habilitação e plano para 2027 | 2 |
+| 30/11/2026 | Pedido 20 | 008925.2026-07 | Mortalidade infantil e pré-natal por UBS | 2 |
+| 30/11/2026 | Pedido 21 | 008926.2026-77 | Sífilis em gestantes e bebês | 2 |
+| 30/11/2026 | Pedido 22 | 008929.2026-93 | Esgoto: cumprimento da sentença federal de 2021 | 2 |
+| 30/11/2026 | Pedido 23 | 008932.2026-12 | Plano Municipal de Segurança e atas do Conselho | 2 |
+| 30/11/2026 | Pedido 24 | 008933.2026-82 | Aterro sanitário: contrato que vence em 10/12, substituto e pesagens | 2 |
+| 30/11/2026 | Pedido 25 | 008934.2026-55 | Material impresso da Educação (Conectar) | 2 |
+| 30/11/2026 | Pedido 26 | 008935.2026-28 | Fila da creche e da pré-escola por CMEI | 2 |
+| 30/11/2026 | Pedido 27 | 008936.2026-98 | Saúde da Família: equipes, cobertura e expansão | 2 |
+| 30/11/2026 | Pedido 28 | 008937.2026-71 | Receita de impostos de 2026: previsão de R$ 348 mi para R$ 599 mi | 2 |
+| 30/11/2026 | C3 | 2026111046 | PPP do esgoto: cobertura, obras e imóveis sem ligação por bairro | 2 |
+| 30/11/2026 | Pedido 29 | 2026111048 | Homicídios de 2019 a 2025 por bairro, dia e horário, sem nenhum nome | 2 |
+| 30/11/2026 | Pedido 31 | 008943.2026-06 | Limpeza das ruas: contrato da Forte Ambiental acaba em 02/12 sem licitação nova | 2 |
+| 30/11/2026 | Pedido 32 | 008944.2026-76 | Emergências que o Plano de Contratações 2026 previa licitar | 2 |
+| 30/11/2026 | Pedido 33 | 008945.2026-49 | Material da Moderna em 2024: R$ 38,5 mi pagos, contrato publicado de R$ 16,0 mi | 2 |
+| 30/11/2026 | Pedido 35 | 008947.2026-92 | Iluminação LED: contrato de R$ 107 mi que vence em 21/03/2027 | 2 |
+| 30/11/2026 | Pedido 37 | 008949.2026-38 | Fila de consultas especializadas e exames, por posto | 2 |
+| 30/11/2026 | Pedido 38 | 008950.2026-11 | Alfabetização por escola, 2023 a 2025, e metas | 2 |
 
 ### Vencem nos próximos 7 dias
 
@@ -515,7 +515,7 @@ Um alerta não é acusação: é um padrão que pede explicação. Confira sempr
 | 34bdbed1bde0 | alta | R20 | 3 emergências para o mesmo serviço: "Contratação emergencial de entidade de direito privado, sem fins lucra" | Por que esse serviço voltou a ser contratado por emergência e quando sai a licitação definitiva? | [ver](https://pncp.gov.br/app/editais/27150549000119/2024/124) |
 | 0b21899fd263 | alta | R27 | Contrato 76/2022 com CONSORCIO S3 ILUMINACAO termina em 21/03/2027, depois de 60 meses, sem licitação parecida no PNCP | O contrato chega ao fim do prazo máximo em breve. Já existe licitação publicada para substituí-lo? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos/csv?unidadeGestoraId=6&exercicio=2022) |
 | 767f38c7535d | alta | R32 | Concorrência - Presencial 08/2025 de R$ 67.681.016,78 feita na forma presencial | A lei manda fazer licitação de preferência pela internet. Por que esta foi presencial, onde está a motivação e onde estão as gravações da sessão? | [ver](https://pncp.gov.br/app/editais/27150549000119/2025/125) |
-| 6854005fa915 | alta | R30 | Seleção sem conclusão há 147 dias, suspensa desde 25/08/2026 enquanto a emergência com HOSPITAL E MATERNIDADE SAO SEBASTIAO - SANTA CASA DE MISERICORDIA DE SALTO GRANDE (184/2026) está valendo | A licitação (ou o chamamento) para este serviço ainda não foi concluída, meses depois de publicada. O que falta para concluí-la, e até quando a emergência vai continuar? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos-emergenciais/csv?unidadeGestoraId=6&exercicio=2026) |
+| 6854005fa915 | alta | R30 | Seleção sem conclusão há 148 dias, suspensa desde 25/08/2026 enquanto a emergência com HOSPITAL E MATERNIDADE SAO SEBASTIAO - SANTA CASA DE MISERICORDIA DE SALTO GRANDE (184/2026) está valendo | A licitação (ou o chamamento) para este serviço ainda não foi concluída, meses depois de publicada. O que falta para concluí-la, e até quando a emergência vai continuar? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos-emergenciais/csv?unidadeGestoraId=6&exercicio=2026) |
 | 800798c1b0aa | alta | R23 | Contrato emergencial (sem licitação) 184/2026 com HOSPITAL E MATERNIDADE SAO SEBASTIAO - SANTA CASA DE MISERICORDIA DE SALTO GRANDE: R$ 54.334.515,72 | Qual foi a emergência e quando sai a licitação definitiva? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos-emergenciais/csv?unidadeGestoraId=6&exercicio=2026) |
 | 6dcfb14e1221 | alta | R21 | CINCO ESTRELAS CONSTRUTORA E INCORPORADORA EIRELI: R$ 51.104.741,59 pagos sobre empenhos de 2026 | Qual contrato explica esse aumento e como ele foi licitado? | [ver](https://wstransparencia.cariacica.es.gov.br/api/despesa/fornecedor?exercicio=2026&nomeCPFCNPJ=30.686.869/0001-00) |
 | 1f142f5c28e9 | alta | R23 | Contrato emergencial (sem licitação) 85/2022 com INSTITUTO ESPERANCA: R$ 49.554.441,87 | Qual foi a emergência e quando sai a licitação definitiva? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos-emergenciais/csv?unidadeGestoraId=6&exercicio=2022) |
@@ -533,7 +533,7 @@ Um alerta não é acusação: é um padrão que pede explicação. Confira sempr
 | 59af558c7358 | alta | R21 | ARTT ENGENHARIA LTDA.: R$ 20.708.708,04 pagos sobre empenhos de 2024 | Qual contrato explica esse aumento e como ele foi licitado? | [ver](https://wstransparencia.cariacica.es.gov.br/api/despesa/fornecedor?exercicio=2024&nomeCPFCNPJ=29.935.750/0001-37) |
 | d1d15c3193c3 | alta | R06 | 3 contratações emergenciais com SERDEL SERVIÇOS E CONSERVAÇÃO LTDA | Qual foi a emergência em cada contratação e por que ela se repetiu com o mesmo fornecedor? | [ver](https://pncp.gov.br/app/contratos/27150549000119/2026/21) |
 | 461c0d9da045 | alta | R23 | Contrato emergencial (sem licitação) 62/2026 com SERDEL SERVIÇOS E CONSERVAÇÃO LTDA: R$ 13.547.427,36 | Qual foi a emergência e quando sai a licitação definitiva? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos-emergenciais/csv?unidadeGestoraId=6&exercicio=2026) |
-| e7c4f5e4fd16 | alta | R30 | Seleção sem conclusão há 250 dias, suspensa enquanto a emergência com SERDEL SERVIÇOS E CONSERVAÇÃO LTDA (62/2026) está valendo | A licitação (ou o chamamento) para este serviço ainda não foi concluída, meses depois de publicada. O que falta para concluí-la, e até quando a emergência vai continuar? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos-emergenciais/csv?unidadeGestoraId=6&exercicio=2026) |
+| e7c4f5e4fd16 | alta | R30 | Seleção sem conclusão há 251 dias, suspensa enquanto a emergência com SERDEL SERVIÇOS E CONSERVAÇÃO LTDA (62/2026) está valendo | A licitação (ou o chamamento) para este serviço ainda não foi concluída, meses depois de publicada. O que falta para concluí-la, e até quando a emergência vai continuar? | [ver](https://wstransparencia.cariacica.es.gov.br/api/contratos-emergenciais/csv?unidadeGestoraId=6&exercicio=2026) |
 
 ## Limitações conhecidas
 
