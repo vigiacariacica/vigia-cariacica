@@ -1,6 +1,6 @@
 # Qualidade dos dados
 
-_Última execução: 2026-12-02T12:45:57Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
+_Última execução: 2026-12-03T12:57:11Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
 
 **Status:** ❌ há problemas (ver abaixo)
 
@@ -25,7 +25,7 @@ Quando uma checagem bloqueante falha, o arquivo novo **não** é gravado: fica a
 | vinculos.csv | folha_nominal_adiada | não | 2026/8: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
 | vinculos.csv | folha_nominal_adiada | não | 2026/7: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
 | vinculos.csv | folha_nominal_adiada | não | 2026/4: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
-| vinculos.csv | folha_nominal_x_cargos | não | 2026/10: 8849 matrículas na folha nominal x 9063 na consulta por cargo (-2.4%) |
+| vinculos.csv | folha_nominal_x_cargos | não | 2026/11: 8860 matrículas na folha nominal x 9052 na consulta por cargo (-2.1%) |
 | fila_resumo_mensal.csv | links_da_fila | não | página da fila fora para o robô e nenhum link guardado |
 
 ## Conciliação: portal da prefeitura x Tesouro (Siconfi)
