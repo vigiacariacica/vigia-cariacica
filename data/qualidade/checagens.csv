@@ -153,7 +153,7 @@ transparencia,diarias_2025.csv,formato_Ano,True,True,0 linhas fora do padrão (1
 transparencia,diarias_2025.csv,formato_Data,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,diarias_2025.csv,formato_ValorEmpenhado,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,diarias_2025.csv,sem_queda_de_linhas,True,True,94→94 (+0.00%)
-transparencia,diarias_2025.csv,sem_queda_do_total,True,True,"R$ 86.248,20→86.248,20 (+0.00%)"
+transparencia,diarias_2025.csv,sem_queda_do_total,True,True,"R$ 86.248,20→86.248,20 (-0.00%)"
 transparencia,diarias_2026.csv,nao_vazio,True,True,133 linhas
 transparencia,diarias_2026.csv,colunas,True,True,todas presentes
 transparencia,diarias_2026.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
@@ -174,21 +174,21 @@ transparencia,receitas_2026.csv,formato_Numero,True,True,0 linhas fora do padrã
 transparencia,receitas_2026.csv,formato_ValorPrevisto,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,receitas_2026.csv,formato_ValorRealizado,True,True,6 linhas fora do padrão (99.9834% ok)
 transparencia,receitas_2026.csv,sem_queda_de_linhas,True,True,36108→36108 (+0.00%)
-transparencia,receitas_2026.csv,sem_queda_do_total,True,True,"R$ 11.820.792.917,58→11.844.487.777,40 (+0.20%)"
+transparencia,receitas_2026.csv,sem_queda_do_total,True,True,"R$ 11.844.487.777,40→11.848.697.091,11 (+0.04%)"
 transparencia,licitacoes_2025.csv,nao_vazio,True,True,8040 linhas
 transparencia,licitacoes_2025.csv,colunas,True,True,todas presentes
 transparencia,licitacoes_2025.csv,formato_Modalidade,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,licitacoes_2025.csv,formato_ValorTotal,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,licitacoes_2025.csv,formato_ValorTotalHomologado,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,licitacoes_2025.csv,sem_queda_de_linhas,True,True,8040→8040 (+0.00%)
-transparencia,licitacoes_2025.csv,sem_queda_do_total,True,True,"R$ 899.141.768,34→900.056.648,49 (+0.10%)"
-transparencia,licitacoes_2026.csv,nao_vazio,True,True,6823 linhas
+transparencia,licitacoes_2025.csv,sem_queda_do_total,True,True,"R$ 900.056.648,49→900.056.648,49 (+0.00%)"
+transparencia,licitacoes_2026.csv,nao_vazio,True,True,6866 linhas
 transparencia,licitacoes_2026.csv,colunas,True,True,todas presentes
 transparencia,licitacoes_2026.csv,formato_Modalidade,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,licitacoes_2026.csv,formato_ValorTotal,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,licitacoes_2026.csv,formato_ValorTotalHomologado,True,True,0 linhas fora do padrão (100.0000% ok)
-transparencia,licitacoes_2026.csv,sem_queda_de_linhas,True,True,6804→6823 (+0.28%)
-transparencia,licitacoes_2026.csv,sem_queda_do_total,True,True,"R$ 1.167.402.301,15→1.492.588.706,35 (+27.86%)"
+transparencia,licitacoes_2026.csv,sem_queda_de_linhas,True,True,6823→6866 (+0.63%)
+transparencia,licitacoes_2026.csv,sem_queda_do_total,True,True,"R$ 1.492.588.706,35→1.493.772.333,78 (+0.08%)"
 folha,folha_mensal.csv,nao_vazio,True,True,95 linhas
 folha,folha_mensal.csv,colunas,True,True,todas presentes
 folha,folha_mensal.csv,formato_ano,True,True,0 linhas fora do padrão (100.0000% ok)
@@ -283,100 +283,7 @@ divida,pedidos_emprestimo.csv,formato_id_pleito,True,True,0 linhas fora do padr�
 divida,pedidos_emprestimo.csv,formato_status,True,True,0 linhas fora do padrão (100.0000% ok)
 divida,pedidos_emprestimo.csv,sem_queda_de_linhas,True,True,18→18 (+0.00%)
 divida,pedidos_emprestimo.csv,sem_queda_do_total,True,True,"R$ 624.850.450,27→624.850.450,27 (+0.00%)"
-estado,convenios_2019.csv,nao_vazio,True,True,1 linhas
-estado,convenios_2019.csv,colunas,True,True,todas presentes
-estado,convenios_2019.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2019.csv,ano_fechado_inalterado,True,False,"linhas 1→1, total R$ 418.055,94→418.055,94"
-estado,convenios_2020.csv,nao_vazio,True,True,2 linhas
-estado,convenios_2020.csv,colunas,True,True,todas presentes
-estado,convenios_2020.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2020.csv,ano_fechado_inalterado,True,False,"linhas 2→2, total R$ 8.412.295,56→8.412.295,56"
-estado,convenios_2021.csv,nao_vazio,True,True,13 linhas
-estado,convenios_2021.csv,colunas,True,True,todas presentes
-estado,convenios_2021.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2021.csv,ano_fechado_inalterado,True,False,"linhas 13→13, total R$ 39.834.048,21→39.834.048,21"
-estado,convenios_2022.csv,nao_vazio,True,True,5 linhas
-estado,convenios_2022.csv,colunas,True,True,todas presentes
-estado,convenios_2022.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2022.csv,ano_fechado_inalterado,True,False,"linhas 5→5, total R$ 23.683.569,14→23.683.569,14"
-estado,convenios_2023.csv,nao_vazio,True,True,2 linhas
-estado,convenios_2023.csv,colunas,True,True,todas presentes
-estado,convenios_2023.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2023.csv,ano_fechado_inalterado,True,False,"linhas 2→2, total R$ 1.460.270,28→1.460.270,28"
-estado,convenios_2024.csv,nao_vazio,True,True,9 linhas
-estado,convenios_2024.csv,colunas,True,True,todas presentes
-estado,convenios_2024.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2024.csv,ano_fechado_inalterado,True,False,"linhas 9→9, total R$ 71.178.745,36→71.178.745,36"
-estado,convenios_2025.csv,nao_vazio,True,True,12 linhas
-estado,convenios_2025.csv,colunas,True,True,todas presentes
-estado,convenios_2025.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2025.csv,sem_queda_de_linhas,True,True,12→12 (+0.00%)
-estado,convenios_2025.csv,sem_queda_do_total,True,True,"R$ 94.508.329,18→94.508.329,18 (-0.00%)"
-estado,convenios_2026.csv,nao_vazio,True,True,10 linhas
-estado,convenios_2026.csv,colunas,True,True,todas presentes
-estado,convenios_2026.csv,formato_cod,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_2026.csv,sem_queda_de_linhas,True,True,10→10 (+0.00%)
-estado,convenios_2026.csv,sem_queda_do_total,True,True,"R$ 254.389.803,79→254.389.803,79 (+0.00%)"
 estado,convenios_pagamentos_2019.csv,sem_linhas_de_cariacica,True,False,"983 linhas no arquivo do Estado, nenhuma de Cariacica"
-estado,convenios_pagamentos_2020.csv,nao_vazio,True,True,10 linhas
-estado,convenios_pagamentos_2020.csv,colunas,True,True,todas presentes
-estado,convenios_pagamentos_2020.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_pagamentos_2020.csv,ano_fechado_inalterado,True,False,"linhas 10→10, total R$ 365.863,83→365.863,83"
-estado,convenios_pagamentos_2021.csv,nao_vazio,True,True,274 linhas
-estado,convenios_pagamentos_2021.csv,colunas,True,True,todas presentes
-estado,convenios_pagamentos_2021.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_pagamentos_2021.csv,ano_fechado_inalterado,True,False,"linhas 274→274, total R$ 35.719.780,18→35.719.780,18"
-estado,convenios_pagamentos_2022.csv,nao_vazio,True,True,84 linhas
-estado,convenios_pagamentos_2022.csv,colunas,True,True,todas presentes
-estado,convenios_pagamentos_2022.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_pagamentos_2022.csv,ano_fechado_inalterado,True,False,"linhas 84→84, total R$ 17.079.461,63→17.079.461,63"
-estado,convenios_pagamentos_2023.csv,nao_vazio,True,True,14 linhas
-estado,convenios_pagamentos_2023.csv,colunas,True,True,todas presentes
-estado,convenios_pagamentos_2023.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_pagamentos_2023.csv,ano_fechado_inalterado,True,False,"linhas 14→14, total R$ 690.135,14→690.135,14"
-estado,convenios_pagamentos_2024.csv,nao_vazio,True,True,150 linhas
-estado,convenios_pagamentos_2024.csv,colunas,True,True,todas presentes
-estado,convenios_pagamentos_2024.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_pagamentos_2024.csv,ano_fechado_inalterado,True,False,"linhas 150→150, total R$ 69.340.943,56→69.340.943,56"
-estado,convenios_pagamentos_2025.csv,nao_vazio,True,True,154 linhas
-estado,convenios_pagamentos_2025.csv,colunas,True,True,todas presentes
-estado,convenios_pagamentos_2025.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_pagamentos_2025.csv,sem_queda_de_linhas,True,True,154→154 (+0.00%)
-estado,convenios_pagamentos_2025.csv,sem_queda_do_total,True,True,"R$ 64.014.132,45→64.014.132,45 (+0.00%)"
-estado,convenios_pagamentos_2026.csv,nao_vazio,True,True,91 linhas
-estado,convenios_pagamentos_2026.csv,colunas,True,True,todas presentes
-estado,convenios_pagamentos_2026.csv,formato_Ano,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_pagamentos_2026.csv,sem_queda_de_linhas,True,True,91→91 (+0.00%)
-estado,convenios_pagamentos_2026.csv,sem_queda_do_total,True,True,"R$ 57.620.656,57→57.620.656,57 (+0.00%)"
-estado,convenios_aditivos_2019.csv,nao_vazio,True,True,1 linhas
-estado,convenios_aditivos_2019.csv,colunas,True,True,todas presentes
-estado,convenios_aditivos_2019.csv,formato_codConvenio,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_aditivos_2019.csv,ano_fechado_inalterado,True,False,"linhas 1→1, total R$ 0,00→0,00"
-estado,convenios_aditivos_2020.csv,nao_vazio,True,True,6 linhas
-estado,convenios_aditivos_2020.csv,colunas,True,True,todas presentes
-estado,convenios_aditivos_2020.csv,formato_codConvenio,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_aditivos_2020.csv,ano_fechado_inalterado,True,False,"linhas 6→6, total R$ 0,00→0,00"
-estado,convenios_aditivos_2021.csv,nao_vazio,True,True,16 linhas
-estado,convenios_aditivos_2021.csv,colunas,True,True,todas presentes
-estado,convenios_aditivos_2021.csv,formato_codConvenio,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_aditivos_2021.csv,ano_fechado_inalterado,True,False,"linhas 16→16, total R$ 935.864,97→935.864,97"
-estado,convenios_aditivos_2022.csv,nao_vazio,True,True,10 linhas
-estado,convenios_aditivos_2022.csv,colunas,True,True,todas presentes
-estado,convenios_aditivos_2022.csv,formato_codConvenio,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_aditivos_2022.csv,ano_fechado_inalterado,True,False,"linhas 10→10, total R$ 191.129,36→191.129,36"
-estado,convenios_aditivos_2023.csv,nao_vazio,True,True,6 linhas
-estado,convenios_aditivos_2023.csv,colunas,True,True,todas presentes
-estado,convenios_aditivos_2023.csv,formato_codConvenio,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_aditivos_2023.csv,ano_fechado_inalterado,True,False,"linhas 6→6, total R$ 90.904,93→90.904,93"
-estado,convenios_aditivos_2024.csv,nao_vazio,True,True,10 linhas
-estado,convenios_aditivos_2024.csv,colunas,True,True,todas presentes
-estado,convenios_aditivos_2024.csv,formato_codConvenio,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_aditivos_2024.csv,ano_fechado_inalterado,True,False,"linhas 10→10, total R$ 5.293.418,58→5.293.418,58"
-estado,convenios_aditivos_2025.csv,nao_vazio,True,True,5 linhas
-estado,convenios_aditivos_2025.csv,colunas,True,True,todas presentes
-estado,convenios_aditivos_2025.csv,formato_codConvenio,True,True,0 linhas fora do padrão (100.0000% ok)
-estado,convenios_aditivos_2025.csv,sem_queda_de_linhas,True,True,5→5 (+0.00%)
-estado,convenios_aditivos_2025.csv,sem_queda_do_total,True,True,"R$ 0,00→0,00 (+0.00%)"
 estado,convenios_aditivos_2026.csv,sem_linhas_de_cariacica,True,False,"10 linhas no arquivo do Estado, nenhuma de Cariacica"
 cauc,cauc.csv,nao_vazio,True,True,1568 linhas
 cauc,cauc.csv,colunas,True,True,todas presentes
@@ -393,14 +300,14 @@ transparencia,pagamentos_2025.csv,formato_ValorEmpenhado,True,True,0 linhas fora
 transparencia,pagamentos_2025.csv,formato_CpfCnpjFornecedor,True,True,1 linhas fora do padrão (99.9952% ok)
 transparencia,pagamentos_2025.csv,sem_queda_de_linhas,True,True,21050→21050 (+0.00%)
 transparencia,pagamentos_2025.csv,sem_queda_do_total,True,True,"R$ 1.695.786.990,39→1.695.786.990,39 (-0.00%)"
-transparencia,pagamentos_2026.csv,nao_vazio,True,True,23923 linhas
+transparencia,pagamentos_2026.csv,nao_vazio,True,True,23946 linhas
 transparencia,pagamentos_2026.csv,colunas,True,True,todas presentes
 transparencia,pagamentos_2026.csv,formato_IdEmpenho,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,pagamentos_2026.csv,formato_Data,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,pagamentos_2026.csv,formato_ValorEmpenhado,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,pagamentos_2026.csv,formato_CpfCnpjFornecedor,True,True,1 linhas fora do padrão (99.9958% ok)
-transparencia,pagamentos_2026.csv,sem_queda_de_linhas,True,True,23923→23923 (+0.00%)
-transparencia,pagamentos_2026.csv,sem_queda_do_total,True,True,"R$ 1.946.341.914,07→1.946.341.914,07 (+0.00%)"
+transparencia,pagamentos_2026.csv,sem_queda_de_linhas,True,True,23946→23946 (+0.00%)
+transparencia,pagamentos_2026.csv,sem_queda_do_total,True,True,"R$ 1.947.753.607,40→1.947.753.607,40 (-0.00%)"
 transparencia,contratos_2025.csv,nao_vazio,True,True,135 linhas
 transparencia,contratos_2025.csv,colunas,True,True,todas presentes
 transparencia,contratos_2025.csv,formato_NumeroContrato,True,True,0 linhas fora do padrão (100.0000% ok)
@@ -408,8 +315,8 @@ transparencia,contratos_2025.csv,formato_AnoContrato,True,True,0 linhas fora do 
 transparencia,contratos_2025.csv,formato_ValorContratado,True,True,0 linhas fora do padrão (100.0000% ok)
 transparencia,contratos_2025.csv,sem_queda_de_linhas,True,True,135→135 (+0.00%)
 transparencia,contratos_2025.csv,sem_queda_do_total,True,True,"R$ 622.415.986,35→622.415.986,35 (+0.00%)"
-todas,data/cauc/cauc.csv,guarda_final,True,True,registros 1372→1372
-todas,data/diario_oficial/edicoes.csv,guarda_final,True,True,registros 29→30
+todas,data/cauc/cauc.csv,guarda_final,True,True,registros 1372→1568
+todas,data/diario_oficial/edicoes.csv,guarda_final,True,True,registros 30→30
 todas,data/divida/pedidos_emprestimo.csv,guarda_final,True,True,registros 18→18
 todas,data/equipamentos/escolas.csv,guarda_final,True,True,registros 200→200
 todas,data/equipamentos/saude.csv,guarda_final,True,True,registros 40→40
@@ -480,11 +387,11 @@ todas,data/ibge/ipca.csv,guarda_final,True,True,registros 142→142
 todas,data/pedidos/pedidos.csv,guarda_final,True,True,registros 62→62
 todas,data/pedidos/perguntas_publicas.csv,guarda_final,True,True,registros 62→62
 todas,data/pedidos/respostas_publicas.csv,guarda_final,True,True,registros 4→4
-todas,data/pncp/arquivos_compras.csv,guarda_final,True,True,registros 2976→2976
+todas,data/pncp/arquivos_compras.csv,guarda_final,True,True,registros 2981→2981
 todas,data/pncp/atas.csv,guarda_final,True,True,registros 292→292
-todas,data/pncp/contratacoes.csv,guarda_final,True,True,registros 916→916
-todas,data/pncp/contratos.csv,guarda_final,True,True,registros 280→280
-todas,data/pncp/itens.csv,guarda_final,True,True,registros 13259→13259
+todas,data/pncp/contratacoes.csv,guarda_final,True,True,registros 925→925
+todas,data/pncp/contratos.csv,guarda_final,True,True,registros 282→282
+todas,data/pncp/itens.csv,guarda_final,True,True,registros 13287→13287
 todas,data/pncp/orgaos.csv,guarda_final,True,True,registros 4→4
 todas,data/pncp/resultados.csv,guarda_final,True,True,registros 2846→2846
 todas,data/pncp/termos.csv,guarda_final,True,True,registros 187→187
@@ -496,7 +403,7 @@ todas,data/raiox/ideb-cidades.csv,guarda_final,True,True,registros 15→15
 todas,data/raiox/ideb-escolas-cariacica.csv,guarda_final,True,True,registros 189→189
 todas,data/raiox/ideb-municipios.csv,guarda_final,True,True,registros 45→45
 todas,data/raiox/indicadores-grande-vitoria.csv,guarda_final,True,True,registros 14→14
-todas,data/receita/empresas.csv,guarda_final,True,True,registros 301→301
+todas,data/receita/empresas.csv,guarda_final,True,True,registros 303→303
 todas,data/refinado/deflator.csv,guarda_final,True,True,registros 8→8
 todas,data/refinado/elemento_ano.csv,guarda_final,True,True,registros 358→358
 todas,data/refinado/fornecedores.csv,guarda_final,True,True,registros 2345→2345
@@ -579,7 +486,7 @@ todas,data/transparencia/licitacoes_2022.csv,guarda_final,True,True,registros 43
 todas,data/transparencia/licitacoes_2023.csv,guarda_final,True,True,registros 9161→9161
 todas,data/transparencia/licitacoes_2024.csv,guarda_final,True,True,registros 2657→2657
 todas,data/transparencia/licitacoes_2025.csv,guarda_final,True,True,registros 8040→8040
-todas,data/transparencia/licitacoes_2026.csv,guarda_final,True,True,registros 6804→6823
+todas,data/transparencia/licitacoes_2026.csv,guarda_final,True,True,registros 6823→6866
 todas,data/transparencia/obras_2010.csv,guarda_final,True,True,registros 1→1
 todas,data/transparencia/obras_2011.csv,guarda_final,True,True,registros 4→4
 todas,data/transparencia/obras_2012.csv,guarda_final,True,True,registros 11→11
@@ -603,9 +510,9 @@ todas,data/transparencia/pagamentos_2022.csv,guarda_final,True,True,registros 19
 todas,data/transparencia/pagamentos_2023.csv,guarda_final,True,True,registros 24623→24623
 todas,data/transparencia/pagamentos_2024.csv,guarda_final,True,True,registros 20473→20473
 todas,data/transparencia/pagamentos_2025.csv,guarda_final,True,True,registros 21050→21050
-todas,data/transparencia/pagamentos_2026.csv,guarda_final,True,True,registros 23870→23923
+todas,data/transparencia/pagamentos_2026.csv,guarda_final,True,True,registros 23923→23946
 todas,data/transparencia/penalizados.csv,guarda_final,True,True,registros 4→4
-todas,data/transparencia/receita_acompanhamento.csv,guarda_final,True,True,registros 270→285
+todas,data/transparencia/receita_acompanhamento.csv,guarda_final,True,True,registros 285→300
 todas,data/transparencia/receitas_2019.csv,guarda_final,True,True,registros 19164→19164
 todas,data/transparencia/receitas_2020.csv,guarda_final,True,True,registros 19185→19185
 todas,data/transparencia/receitas_2021.csv,guarda_final,True,True,registros 19221→19221
@@ -615,7 +522,7 @@ todas,data/transparencia/receitas_2024.csv,guarda_final,True,True,registros 3595
 todas,data/transparencia/receitas_2025.csv,guarda_final,True,True,registros 36006→36006
 todas,data/transparencia/receitas_2026.csv,guarda_final,True,True,registros 36108→36108
 todas,data/transparencia/situacao_corrigida.csv,guarda_final,True,True,registros 3→3
-banco,banco/vigia.db,banco_nao_encolhe,True,True,"bruto 39290, orgaos 159, contratacoes 10097, itens 68737, resultados 28201, contratos 282, termos 187, atas 292, fornecedores 303, socios 710, sancoes 0, servidores 0, alertas 506"
+banco,banco/vigia.db,banco_nao_encolhe,True,True,"bruto 39311, orgaos 159, contratacoes 10098, itens 68737, resultados 28201, contratos 282, termos 187, atas 292, fornecedores 303, socios 710, sancoes 0, servidores 0, alertas 507"
 conciliacao,pagamentos_2019.csv,portal_x_siconfi,True,False,"portal 702,0 mi x Siconfi 708,9 mi (-0.97%)"
 conciliacao,pagamentos_2020.csv,portal_x_siconfi,True,False,"portal 778,2 mi x Siconfi 785,6 mi (-0.94%)"
 conciliacao,pagamentos_2021.csv,portal_x_siconfi,True,False,"portal 892,4 mi x Siconfi 903,5 mi (-1.22%)"
@@ -623,9 +530,9 @@ conciliacao,pagamentos_2022.csv,portal_x_siconfi,True,False,"portal 1.177,0 mi x
 conciliacao,pagamentos_2023.csv,portal_x_siconfi,True,False,"portal 1.336,1 mi x Siconfi 1.349,7 mi (-1.01%)"
 conciliacao,pagamentos_2024.csv,portal_x_siconfi,True,False,"portal 1.646,0 mi x Siconfi 1.654,3 mi (-0.50%)"
 conciliacao,pagamentos_2025.csv,portal_x_siconfi,True,False,"portal 1.695,8 mi x Siconfi 1.713,8 mi (-1.05%)"
-alertas,data/alertas.csv,lista_publica_nao_encolhe,True,True,alertas 463→464
-todas,data/cauc/cauc.csv,guarda_final,True,True,registros 1372→1372
-todas,data/diario_oficial/edicoes.csv,guarda_final,True,True,registros 29→30
+alertas,data/alertas.csv,lista_publica_nao_encolhe,True,True,alertas 464→466
+todas,data/cauc/cauc.csv,guarda_final,True,True,registros 1372→1568
+todas,data/diario_oficial/edicoes.csv,guarda_final,True,True,registros 30→30
 todas,data/divida/pedidos_emprestimo.csv,guarda_final,True,True,registros 18→18
 todas,data/equipamentos/escolas.csv,guarda_final,True,True,registros 200→200
 todas,data/equipamentos/saude.csv,guarda_final,True,True,registros 40→40
@@ -696,11 +603,11 @@ todas,data/ibge/ipca.csv,guarda_final,True,True,registros 142→142
 todas,data/pedidos/pedidos.csv,guarda_final,True,True,registros 62→62
 todas,data/pedidos/perguntas_publicas.csv,guarda_final,True,True,registros 62→62
 todas,data/pedidos/respostas_publicas.csv,guarda_final,True,True,registros 4→4
-todas,data/pncp/arquivos_compras.csv,guarda_final,True,True,registros 2976→2981
+todas,data/pncp/arquivos_compras.csv,guarda_final,True,True,registros 2981→2982
 todas,data/pncp/atas.csv,guarda_final,True,True,registros 292→292
-todas,data/pncp/contratacoes.csv,guarda_final,True,True,registros 916→925
-todas,data/pncp/contratos.csv,guarda_final,True,True,registros 280→282
-todas,data/pncp/itens.csv,guarda_final,True,True,registros 13259→13287
+todas,data/pncp/contratacoes.csv,guarda_final,True,True,registros 925→925
+todas,data/pncp/contratos.csv,guarda_final,True,True,registros 282→282
+todas,data/pncp/itens.csv,guarda_final,True,True,registros 13287→13287
 todas,data/pncp/orgaos.csv,guarda_final,True,True,registros 4→4
 todas,data/pncp/resultados.csv,guarda_final,True,True,registros 2846→2846
 todas,data/pncp/termos.csv,guarda_final,True,True,registros 187→187
@@ -712,10 +619,10 @@ todas,data/raiox/ideb-cidades.csv,guarda_final,True,True,registros 15→15
 todas,data/raiox/ideb-escolas-cariacica.csv,guarda_final,True,True,registros 189→189
 todas,data/raiox/ideb-municipios.csv,guarda_final,True,True,registros 45→45
 todas,data/raiox/indicadores-grande-vitoria.csv,guarda_final,True,True,registros 14→14
-todas,data/receita/empresas.csv,guarda_final,True,True,registros 301→303
+todas,data/receita/empresas.csv,guarda_final,True,True,registros 303→303
 todas,data/refinado/deflator.csv,guarda_final,True,True,registros 8→8
 todas,data/refinado/elemento_ano.csv,guarda_final,True,True,registros 358→358
-todas,data/refinado/fornecedores.csv,guarda_final,True,True,registros 2345→2345
+todas,data/refinado/fornecedores.csv,guarda_final,True,True,registros 2345→2346
 todas,data/refinado/funcao_ano.csv,guarda_final,True,True,registros 148→148
 todas,data/refinado/modalidade_ano.csv,guarda_final,True,True,registros 30→30
 todas,data/refinado/orgao_ano.csv,guarda_final,True,True,registros 204→204
@@ -795,7 +702,7 @@ todas,data/transparencia/licitacoes_2022.csv,guarda_final,True,True,registros 43
 todas,data/transparencia/licitacoes_2023.csv,guarda_final,True,True,registros 9161→9161
 todas,data/transparencia/licitacoes_2024.csv,guarda_final,True,True,registros 2657→2657
 todas,data/transparencia/licitacoes_2025.csv,guarda_final,True,True,registros 8040→8040
-todas,data/transparencia/licitacoes_2026.csv,guarda_final,True,True,registros 6804→6823
+todas,data/transparencia/licitacoes_2026.csv,guarda_final,True,True,registros 6823→6866
 todas,data/transparencia/obras_2010.csv,guarda_final,True,True,registros 1→1
 todas,data/transparencia/obras_2011.csv,guarda_final,True,True,registros 4→4
 todas,data/transparencia/obras_2012.csv,guarda_final,True,True,registros 11→11
@@ -819,9 +726,9 @@ todas,data/transparencia/pagamentos_2022.csv,guarda_final,True,True,registros 19
 todas,data/transparencia/pagamentos_2023.csv,guarda_final,True,True,registros 24623→24623
 todas,data/transparencia/pagamentos_2024.csv,guarda_final,True,True,registros 20473→20473
 todas,data/transparencia/pagamentos_2025.csv,guarda_final,True,True,registros 21050→21050
-todas,data/transparencia/pagamentos_2026.csv,guarda_final,True,True,registros 23870→23923
+todas,data/transparencia/pagamentos_2026.csv,guarda_final,True,True,registros 23923→23946
 todas,data/transparencia/penalizados.csv,guarda_final,True,True,registros 4→4
-todas,data/transparencia/receita_acompanhamento.csv,guarda_final,True,True,registros 270→285
+todas,data/transparencia/receita_acompanhamento.csv,guarda_final,True,True,registros 285→300
 todas,data/transparencia/receitas_2019.csv,guarda_final,True,True,registros 19164→19164
 todas,data/transparencia/receitas_2020.csv,guarda_final,True,True,registros 19185→19185
 todas,data/transparencia/receitas_2021.csv,guarda_final,True,True,registros 19221→19221

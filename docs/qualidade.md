@@ -1,13 +1,13 @@
 # Qualidade dos dados
 
-_Última execução: 2026-12-04T11:44:02Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
+_Última execução: 2026-12-05T11:27:19Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
 
 **Status:** ❌ há problemas (ver abaixo)
 
-- Checagens feitas: 833 · falharam: 12 (bloqueantes: 0)
+- Checagens feitas: 740 · falharam: 12 (bloqueantes: 0)
 - Fontes que não responderam: transparencia
 - Fora do ar há pouco tempo (bloqueio ou queda da fonte, sem alarme): nenhuma (histórico em `data/qualidade/fontes_fora.csv`)
-- Arquivos crus baixados hoje: 92 (hash SHA-256 em `data/qualidade/manifesto.csv`)
+- Arquivos crus baixados hoje: 70 (hash SHA-256 em `data/qualidade/manifesto.csv`)
 
 Quando uma checagem bloqueante falha, o arquivo novo **não** é gravado: fica a versão anterior.
 
