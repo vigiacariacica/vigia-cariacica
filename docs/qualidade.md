@@ -1,32 +1,15 @@
 # Qualidade dos dados
 
-_Última execução: 2026-12-05T11:27:19Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
+_Última execução: 2026-12-06T07:33:19Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
 
 **Status:** ❌ há problemas (ver abaixo)
 
-- Checagens feitas: 740 · falharam: 12 (bloqueantes: 0)
-- Fontes que não responderam: transparencia
-- Fora do ar há pouco tempo (bloqueio ou queda da fonte, sem alarme): nenhuma (histórico em `data/qualidade/fontes_fora.csv`)
-- Arquivos crus baixados hoje: 70 (hash SHA-256 em `data/qualidade/manifesto.csv`)
+- Checagens feitas: 448 · falharam: 0 (bloqueantes: 0)
+- Fontes que não responderam: vizinhos
+- Fora do ar há pouco tempo (bloqueio ou queda da fonte, sem alarme): pncp (histórico em `data/qualidade/fontes_fora.csv`)
+- Arquivos crus baixados hoje: 4 (hash SHA-256 em `data/qualidade/manifesto.csv`)
 
 Quando uma checagem bloqueante falha, o arquivo novo **não** é gravado: fica a versão anterior.
-
-## Checagens que falharam
-
-| Arquivo | Regra | Bloqueante | Detalhe |
-|---|---|---|---|
-| emendas/anos | ano_fora_da_lista | não | a lista de anos da prefeitura não traz 2025, 2026; consultado(s) mesmo assim |
-| emendas_2025.csv | erro_na_fonte | não | emendas/csv?exercicio=2025 respondeu HTTP 500 { "Message": "An error has occurred." }; a prefeitura precisa corrigir; nada gravado |
-| emendas_2026.csv | erro_na_fonte | não | emendas/csv?exercicio=2026 respondeu HTTP 500 { "Message": "An error has occurred." }; a prefeitura precisa corrigir; nada gravado |
-| emendas_2027.csv | ano_no_futuro | não | a prefeitura lista emendas no exercício 2027 (provavelmente data de validade digitada como ano) |
-| emendas_2031.csv | ano_no_futuro | não | a prefeitura lista emendas no exercício 2031 (provavelmente data de validade digitada como ano) |
-| obras_2026.csv | sem_dados | não | a prefeitura respondeu 'sem dados' para as obras de 2026; nada gravado |
-| diarias | pseudonimo_sem_segredo | não | segredo VIGIA_SAL_PSEUDONIMO ausente: a coluna IdBeneficiario fica vazia (nome e CPF nunca são gravados) |
-| vinculos.csv | folha_nominal_adiada | não | 2026/8: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
-| vinculos.csv | folha_nominal_adiada | não | 2026/7: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
-| vinculos.csv | folha_nominal_adiada | não | 2026/4: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
-| vinculos.csv | folha_nominal_x_cargos | não | 2026/11: 8860 matrículas na folha nominal x 9052 na consulta por cargo (-2.1%) |
-| fila_resumo_mensal.csv | links_da_fila | não | página da fila fora para o robô e nenhum link guardado |
 
 ## Conciliação: portal da prefeitura x Tesouro (Siconfi)
 

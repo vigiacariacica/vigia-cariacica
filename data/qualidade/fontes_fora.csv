@@ -1,2 +1,3 @@
 fonte,fora_desde,ultima_falha,avisado_em,detalhe
-vizinhos,2026-11-15T07:21:26Z,2026-11-29T07:23:31Z,2026-11-29T07:23:31Z,LimiteDeTentativas: Não consegui baixar https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?codigoModalidadeContratacao=6&codigoMunicipioIbge=3205309&dataFinal=20
+vizinhos,2026-11-15T07:21:26Z,2026-12-06T07:32:25Z,2026-12-06T07:32:25Z,LimiteDeTentativas: Não consegui baixar https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?codigoModalidadeContratacao=6&codigoMunicipioIbge=3205309&dataFinal=20
+pncp,2026-12-06T07:32:25Z,2026-12-06T07:32:25Z,,LimiteDeTentativas: Não consegui baixar https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?codigoModalidadeContratacao=12&codigoMunicipioIbge=3201308&dataFinal=2
