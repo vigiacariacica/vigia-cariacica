@@ -1,2 +1,9 @@
 fonte,fora_desde,ultima_falha,avisado_em,detalhe
 vizinhos,2026-11-15T07:21:26Z,2026-12-06T07:32:25Z,2026-12-06T07:32:25Z,LimiteDeTentativas: Não consegui baixar https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?codigoModalidadeContratacao=6&codigoMunicipioIbge=3205309&dataFinal=20
+transparencia,2026-12-07T11:34:27Z,2026-12-07T11:34:27Z,,HTTPError: 403 Client Error: Forbidden for url: https://wstransparencia.cariacica.es.gov.br/api/despesas/csv?exercicio=2025&tipoDespesa=P
+emendas,2026-12-07T11:34:27Z,2026-12-07T11:34:27Z,,HTTPError: 403 Client Error: Forbidden for url: https://wstransparencia.cariacica.es.gov.br/api/emendas/anos
+obras,2026-12-07T11:34:27Z,2026-12-07T11:34:27Z,,HTTPError: 403 Client Error: Forbidden for url: https://wstransparencia.cariacica.es.gov.br/api/obras/anos
+diarias,2026-12-07T11:34:27Z,2026-12-07T11:34:27Z,,HTTPError: 403 Client Error: Forbidden for url: https://wstransparencia.cariacica.es.gov.br/api/diarias/anos
+receitas,2026-12-07T11:34:27Z,2026-12-07T11:34:27Z,,"RuntimeError: receitas: falha em 2025, 2026 (detalhes em docs/qualidade.md)"
+licitacoes,2026-12-07T11:34:27Z,2026-12-07T11:34:27Z,,"RuntimeError: licitacoes: falha em 2025, 2026 (detalhes em docs/qualidade.md)"
+folha,2026-12-07T11:34:27Z,2026-12-07T11:34:27Z,,HTTPError: 403 Client Error: Forbidden for url: https://wstransparencia.cariacica.es.gov.br/api/pessoal/anos
