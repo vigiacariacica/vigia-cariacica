@@ -1,6 +1,6 @@
 # Qualidade dos dados
 
-_Última execução: 2026-12-08T22:26:50Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
+_Última execução: 2026-12-10T01:15:35Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
 
 **Status:** ❌ há problemas (ver abaixo)
 
