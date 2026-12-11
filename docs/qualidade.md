@@ -1,10 +1,10 @@
 # Qualidade dos dados
 
-_Última execução: 2026-12-10T01:15:35Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
+_Última execução: 2026-12-11T03:30:38Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
 
 **Status:** ❌ há problemas (ver abaixo)
 
-- Checagens feitas: 833 · falharam: 12 (bloqueantes: 0)
+- Checagens feitas: 837 · falharam: 21 (bloqueantes: 10)
 - Fontes que não responderam: transparencia
 - Fora do ar há pouco tempo (bloqueio ou queda da fonte, sem alarme): nenhuma (histórico em `data/qualidade/fontes_fora.csv`)
 - Arquivos crus baixados hoje: 92 (hash SHA-256 em `data/qualidade/manifesto.csv`)
@@ -20,7 +20,16 @@ Quando uma checagem bloqueante falha, o arquivo novo **não** é gravado: fica a
 | emendas_2026.csv | erro_na_fonte | não | emendas/csv?exercicio=2026 respondeu HTTP 500 { "Message": "An error has occurred." }; a prefeitura precisa corrigir; nada gravado |
 | emendas_2027.csv | ano_no_futuro | não | a prefeitura lista emendas no exercício 2027 (provavelmente data de validade digitada como ano) |
 | emendas_2031.csv | ano_no_futuro | não | a prefeitura lista emendas no exercício 2031 (provavelmente data de validade digitada como ano) |
-| obras_2026.csv | sem_dados | não | a prefeitura respondeu 'sem dados' para as obras de 2026; nada gravado |
+| obras_2013.csv | sem_queda_de_linhas | sim | 12→8 (-33.33%) |
+| obras_2013.csv | sem_queda_do_total | sim | R$ 16.218.224,18→13.014.613,46 (-19.75%) |
+| obras_2014.csv | sem_queda_de_linhas | sim | 11→6 (-45.45%) |
+| obras_2014.csv | sem_queda_do_total | sim | R$ 28.700.554,47→12.449.834,77 (-56.62%) |
+| obras_2016.csv | sem_queda_do_total | sim | R$ 9.814.907,07→9.283.880,69 (-5.41%) |
+| obras_2021.csv | sem_queda_de_linhas | sim | 20→19 (-5.00%) |
+| obras_2022.csv | sem_queda_do_total | sim | R$ 217.486.647,88→184.627.000,46 (-15.11%) |
+| obras_2023.csv | sem_queda_do_total | sim | R$ 86.341.476,33→81.494.338,85 (-5.61%) |
+| obras_2024.csv | sem_queda_de_linhas | sim | 16→15 (-6.25%) |
+| obras_2024.csv | sem_queda_do_total | sim | R$ 108.296.543,51→106.051.242,48 (-2.07%) |
 | diarias | pseudonimo_sem_segredo | não | segredo VIGIA_SAL_PSEUDONIMO ausente: a coluna IdBeneficiario fica vazia (nome e CPF nunca são gravados) |
 | vinculos.csv | folha_nominal_adiada | não | 2026/8: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
 | vinculos.csv | folha_nominal_adiada | não | 2026/7: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
