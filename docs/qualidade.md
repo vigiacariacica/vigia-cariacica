@@ -1,10 +1,10 @@
 # Qualidade dos dados
 
-_Última execução: 2026-12-11T03:30:38Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
+_Última execução: 2026-12-17T20:22:37Z (UTC). Gerado automaticamente; regras em `vigia/qualidade.py`._
 
 **Status:** ❌ há problemas (ver abaixo)
 
-- Checagens feitas: 837 · falharam: 21 (bloqueantes: 10)
+- Checagens feitas: 842 · falharam: 27 (bloqueantes: 14)
 - Fontes que não responderam: transparencia
 - Fora do ar há pouco tempo (bloqueio ou queda da fonte, sem alarme): nenhuma (histórico em `data/qualidade/fontes_fora.csv`)
 - Arquivos crus baixados hoje: 92 (hash SHA-256 em `data/qualidade/manifesto.csv`)
@@ -34,7 +34,13 @@ Quando uma checagem bloqueante falha, o arquivo novo **não** é gravado: fica a
 | vinculos.csv | folha_nominal_adiada | não | 2026/8: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
 | vinculos.csv | folha_nominal_adiada | não | 2026/7: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
 | vinculos.csv | folha_nominal_adiada | não | 2026/4: HTTPError: 524 Server Error: <none> for url: https://wstransparencia.cariacica.es.gov.br/ap; tenta de novo amanhã |
-| vinculos.csv | folha_nominal_x_cargos | não | 2026/11: 8860 matrículas na folha nominal x 9052 na consulta por cargo (-2.1%) |
+| vinculos.csv | folha_nominal_x_cargos | não | 2026/11: 8860 matrículas na folha nominal x 9245 na consulta por cargo (-4.2%) |
+| convenios_pagamentos_2023.csv | ano_fechado_inalterado | não | linhas 14→13, total R$ 690.135,14→690.135,14 |
+| convenios_pagamentos_2023.csv | ano_fechado_mudanca_grande | sim | mudança acima de 2% num ano fechado; arquivo novo não gravado até conferência |
+| convenios_pagamentos_2024.csv | ano_fechado_inalterado | não | linhas 150→92, total R$ 69.340.943,56→52.575.528,55 |
+| convenios_pagamentos_2024.csv | ano_fechado_mudanca_grande | sim | mudança acima de 2% num ano fechado; arquivo novo não gravado até conferência |
+| convenios_pagamentos_2025.csv | sem_queda_de_linhas | sim | 154→25 (-83.77%) |
+| convenios_pagamentos_2025.csv | sem_queda_do_total | sim | R$ 64.014.132,45→17.813.537,98 (-72.17%) |
 | fila_resumo_mensal.csv | links_da_fila | não | página da fila fora para o robô e nenhum link guardado |
 
 ## Conciliação: portal da prefeitura x Tesouro (Siconfi)
