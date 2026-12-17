@@ -654,6 +654,14 @@ SITUACAO_OBRA = {
     "Em Execução": ("Em andamento", "andamento"),
     "Reiniciada": ("Recomeçou", "andamento"),
     "Paralisada por rescisão contratual": ("Parada: o contrato foi cancelado", "parada"),
+    "Concluída e Não Recebida": ("Concluída e não recebida", "outro"),
+    "Paralisação aguardando termo aditivo": ("Parada: espera a mudança do contrato", "outro"),
+    "Paralisação por outros motivos": ("Parada por outros motivos", "outro"),
+    "Licitação": ("Escolhendo quem faz a obra", "outro"),
+    "Elaborando Projeto Básico": ("Fazendo o projeto", "outro"),
+    "Orçamentação": ("Calculando o custo", "outro"),
+    "Orçamentação Concluída": ("Custo calculado", "outro"),
+    "Aguardando Ordem de Serviço": ("Esperando o aviso para começar", "outro"),
 }
 # nome no sistema de obras -> bairro do Censo (depois de normalizar), quando a escrita muda
 APELIDOS_OBRAS = {"FLOR DE PIRANEMA": "PIRANEMA"}
@@ -717,9 +725,13 @@ def obras(bs: list[dict], hoje: date | None = None) -> dict:
     chaves = {normalizar(b["bairro"]): b["slug"] for b in bs}
     nome_de = {b["slug"]: b["nome"] for b in bs}
     lista = []
+    # a mesma obra pode vir em mais de um exercício (ids 132 e 133 em 2012 e depois): vale o ano mais recente
+    ultimo = {}
     for f in sorted(TRANSP.glob("obras_*.csv")):
-        d = pd.read_csv(f, dtype=str, keep_default_na=False)
-        for r in d.to_dict("records"):
+        for r in pd.read_csv(f, dtype=str, keep_default_na=False).to_dict("records"):
+            ultimo[r["Id"]] = (f, r)
+    for f, r in ultimo.values():
+        if True:
             nome_sit, estado = SITUACAO_OBRA.get(r.get("Situacao", ""), (r.get("Situacao", "") or "Sem situação", "outro"))
             nomes = [n.strip() for n in re.split(r"[,;]", r.get("Bairros", "")) if n.strip()]
             nome = re.sub(r"\s+", " ", r["Nome"]).strip()
