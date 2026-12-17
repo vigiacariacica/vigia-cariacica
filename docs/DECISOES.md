@@ -225,3 +225,6 @@ e fila na fonte oficial. O que muda e por quê:
   baixo. A planilha de outubro de 2026 tem 1.243 datas depois do fim do mês (`data/fila/LEIA-ME.md`).
 - **Problemas:** sem taxa de assassinatos sem link e sem recorte; sífilis pelo número único do projeto (124 casos,
   DataSUS); sem frase de decisão da Justiça sem link.
+
+## 2026-12-17: bloco "Cobre você também" em /perguntas/
+Explica ao morador como pedir informação (Lei 12.527, arts. 10, 11, 15), com modelo. Só lei federal conferida; URL do e-SIC e lei municipal ficam fora até conferência. Juiz de ofício 8/10, ajustes aplicados.
